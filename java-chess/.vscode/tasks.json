@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Maven: Run Spring Boot",
+      "type": "shell",
+      "command": "mvn spring-boot:run",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Maven: Test",
+      "type": "shell",
+      "command": "mvn test",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Maven: Package JAR",
+      "type": "shell",
+      "command": "mvn clean package -DskipTests",
+      "problemMatcher": []
+    }
+  ]
+}

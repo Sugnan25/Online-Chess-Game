@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ChessArenaApplication<com.chessarena-chess-arena>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.chessarena.ChessArenaApplication",
+            "projectName": "com.chessarena-chess-arena",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
